@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>COPE & Climbing Instructor Training</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="main-nav"></header>
+
+    <main class="container">
+      <section class="hero">
+        <h1 id="site-title">COPE & Climbing Instructor Training</h1>
+        <p id="site-tagline" class="section-lead">
+          Explore and learn the principles and techniques required for safe
+          climbing and COPE activities operating under BSA policies.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="standards.html" class="btn">View Standards</a>
+          <a href="classTopics.html" class="btn ghost">Browse Class Topics</a>
+          <a href="exam.html" class="btn ghost">Exam</a>
+        </div>
+      </section>
+      <div class="hero">
+        <h2>Have a question? Ask Mike!</h2>
+        <script src="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/df-messenger.js"></script>
+        <df-messenger
+          project-id="instructor-website"
+          agent-id="02c231d6-a041-4ee1-9677-c13442e619e3"
+          language-code="en"
+          max-query-length="-1"
+        >
+          <df-messenger-chat chat-title="Mike"> </df-messenger-chat>
+        </df-messenger>
+      </div>
+    </main>
+
+    <script src="components/navbar.js"></script>
+
+    <script src="components/index.js"></script>
+  </body>
+</html>
